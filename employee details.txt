@@ -1,0 +1,23 @@
+/* employee details */
+#include<stdio.h>
+struct employee
+{
+    int id;
+    char name[100];
+    float salary;
+};
+int main(){
+    struct employee emp;
+    printf("---enter employee details---\n");
+    printf("enter employee id:");
+    scanf("%d",&emp.id);
+    printf("enter employee name:");
+    scanf("%s",emp.name);
+    printf("enter employee salary:");
+    scanf("%f",&emp.salary);
+    printf("\n---Displaying employee details---\n");
+    printf("ID :%d\n",emp.id);
+    printf("Name :%s\n",emp.name);
+    printf("Salary :%f\n",emp.salary);
+    return 0;
+}
